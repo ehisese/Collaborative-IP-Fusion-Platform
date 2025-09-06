@@ -316,7 +316,6 @@
     (ok true)
   )
 )
-
 ;; Create IP license
 (define-public (create-ip-license
   (ip-id uint)
