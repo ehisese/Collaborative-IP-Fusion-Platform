@@ -383,7 +383,6 @@
     (ok true)
   )
 )
-
 ;; Add revenue to fusion project
 (define-public (add-fusion-revenue (fusion-id uint) (amount uint))
   (let
