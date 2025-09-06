@@ -497,7 +497,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate IP asset
 (define-public (deactivate-ip-asset (ip-id uint))
   (let
