@@ -464,7 +464,6 @@
     (ok true)
   )
 )
-
 ;; Transfer balance between users
 (define-private (transfer-balance (from principal) (to principal) (amount uint))
   (let
