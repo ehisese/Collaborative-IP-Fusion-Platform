@@ -204,7 +204,6 @@
     (ok ip-id)
   )
 )
-
 ;; Create fusion project
 (define-public (create-fusion-project
   (title (string-ascii 100))
