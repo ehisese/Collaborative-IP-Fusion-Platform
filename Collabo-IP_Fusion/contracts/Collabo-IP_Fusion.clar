@@ -432,7 +432,6 @@
     (ok distributable-amount)
   )
 )
-
 ;; Deposit funds to user balance
 (define-public (deposit-funds (amount uint))
   (let
