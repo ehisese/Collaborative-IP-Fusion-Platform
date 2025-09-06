@@ -356,7 +356,6 @@
     (ok license-id)
   )
 )
-
 ;; Pay license fee
 (define-public (pay-license-fee (license-id uint))
   (let
