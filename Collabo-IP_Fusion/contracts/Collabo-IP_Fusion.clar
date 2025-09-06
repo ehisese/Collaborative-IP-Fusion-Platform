@@ -263,7 +263,6 @@
     (ok fusion-id)
   )
 )
-
 ;; Join fusion project
 (define-public (join-fusion-project
   (fusion-id uint)
