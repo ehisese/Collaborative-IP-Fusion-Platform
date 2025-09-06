@@ -480,7 +480,6 @@
     (ok true)
   )
 )
-
 ;; Update IP asset value
 (define-public (update-ip-value (ip-id uint) (new-value uint))
   (let
